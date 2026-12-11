@@ -1,0 +1,11 @@
+{
+  "events": 7,
+  "failed_logins": 5,
+  "alerts": [
+    {
+      "ip": "192.0.2.20",
+      "failures": 4,
+      "reason": "Repeated failed logins"
+    }
+  ]
+}

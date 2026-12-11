@@ -1,0 +1,20 @@
+{
+  "events": 7,
+  "failed_logins": 5,
+  "alerts": [
+    {
+      "ip": "192.0.2.20",
+      "failures": 4,
+      "reason": "Repeated failed logins"
+    }
+  ]
+}
+test_below_threshold (test_analyzer.Tests.test_below_threshold) ... ok
+test_empty (test_analyzer.Tests.test_empty) ... ok
+test_success (test_analyzer.Tests.test_success) ... ok
+test_threshold (test_analyzer.Tests.test_threshold) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK
